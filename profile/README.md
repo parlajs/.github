@@ -12,11 +12,13 @@
 </div>
 
 <div align="center">
-  <img
-    src="./assets/typed-call.svg"
-    alt="TypeScript reports the missing count param, and accepts it once passed"
-    width="560"
-  />
+  <p>
+    <img
+      src="./assets/typed-call.svg"
+      alt="TypeScript reports the missing count param, and accepts it once passed"
+      width="560"
+    />
+  </p>
   <p>
   <a href="https://parlajs.github.io/parla-playground/react/"><img src="./assets/react.svg" alt="React" title="React" width="40" /></a>&nbsp;&nbsp;&nbsp;
   <a href="https://parlajs.github.io/parla-playground/solid/"><img src="./assets/solid.svg" alt="Solid" title="Solid" width="40" /></a>&nbsp;&nbsp;&nbsp;
