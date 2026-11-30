@@ -38,9 +38,3 @@ t.checkout.cart.items({ count: 3 }); // count: number, required
 [Getting started](https://parlajs.github.io/parla/getting-started) ·
 [Why Parla](https://parlajs.github.io/parla/why) ·
 [Blog](https://parlajs.github.io/parla/blog)
-
-| Repository                                                      |                                                                          |
-| --------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| [parla](https://github.com/parlajs/parla)                       | The packages and the docs site                                           |
-| [parla-playground](https://github.com/parlajs/parla-playground) | One app per adapter, [live](https://parlajs.github.io/parla-playground/) |
-| [parla-benchmark](https://github.com/parlajs/parla-benchmark)   | Parla against other i18n libraries                                       |
