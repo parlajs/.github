@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 120" role="img" aria-label="Parla: it speaks many languages">
+<style>
+text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Noto Sans JP', 'Hiragino Sans', sans-serif; text-anchor: middle; }
+.word { font-size: 36px; font-weight: 700; fill: #fff; }
+.lang { font-size: 14px; fill: #eff6ff; }
+.dot, g.w { opacity: 0; }
+g.w:first-of-type { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) {
+.dot { animation: dot 2s infinite; }
+g.w { animation: say 16s infinite; }
+g.w:first-of-type { opacity: 0; }
+}
+@keyframes dot { 0%, 4% { opacity: 1; } 14%, 90% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes say { 0%, 0.625% { opacity: 0; } 2.188%, 10.938% { opacity: 1; } 12.188%, 100% { opacity: 0; } }
+</style>
+<path d="M36 8H304A30 30 0 0 1 334 38V64A30 30 0 0 1 304 94H38L6 116V38A30 30 0 0 1 36 8Z" fill="#2563EB"/>
+<g fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M47 24A11 11 0 0 0 36 35V41Q36 51 23 51Q36 51 36 61V67A11 11 0 0 0 47 78"/>
+<path d="M293 24A11 11 0 0 1 304 35V41Q304 51 317 51Q304 51 304 61V67A11 11 0 0 1 293 78"/>
+</g>
+<circle class="dot" cx="170" cy="51" r="10.5" fill="#38BDF8"/>
+<g>
+<g class="w"><text class="word" x="170" y="57" lang="it">parla</text><text class="lang" x="170" y="79">it</text></g>
+<g class="w" style="animation-delay: 2s"><text class="word" x="170" y="57" lang="en">speaks</text><text class="lang" x="170" y="79">en</text></g>
+<g class="w" style="animation-delay: 4s"><text class="word" x="170" y="57" lang="de">spricht</text><text class="lang" x="170" y="79">de</text></g>
+<g class="w" style="animation-delay: 6s"><text class="word" x="170" y="57" lang="es">habla</text><text class="lang" x="170" y="79">es</text></g>
+<g class="w" style="animation-delay: 8s"><text class="word" x="170" y="57" lang="fr">parle</text><text class="lang" x="170" y="79">fr</text></g>
+<g class="w" style="animation-delay: 10s"><text class="word" x="170" y="57" lang="pt">fala</text><text class="lang" x="170" y="79">pt</text></g>
+<g class="w" style="animation-delay: 12s"><text class="word" x="170" y="57" lang="pl">mówi</text><text class="lang" x="170" y="79">pl</text></g>
+<g class="w" style="animation-delay: 14s"><text class="word" x="170" y="57" lang="ja">話す</text><text class="lang" x="170" y="79">ja</text></g>
+</g>
+</svg>
