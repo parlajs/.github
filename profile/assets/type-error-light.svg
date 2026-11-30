@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 168" role="img" aria-label="TypeScript reports the missing count param of t.checkout.cart.items(), and accepts it once passed">
+<style>
+.m { font: 16px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; fill: #1f2328; white-space: pre; }
+.fn { fill: #8250df; } .kw { fill: #cf222e; } .nu { fill: #0550ae; } .co { fill: #59636e; } .er { fill: #d1242f; font-size: 12px; }
+.cover, .caret, .done { opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+.line { animation: line 12s infinite; }
+.cover { animation: cover 12s infinite; }
+.tail { animation: tail 12s infinite; }
+.caret { animation: caret 12s infinite; }
+.error { animation: error 12s infinite; }
+.done { animation: done 12s infinite; }
+}
+@keyframes line { 0%, 94% { opacity: 1; } 97%, 100% { opacity: 0; } }
+@keyframes cover { 0%, 4% { opacity: 1; transform: none; animation-timing-function: steps(24); } 22% { opacity: 1; transform: translateX(230.4px); } 22.1%, 100% { opacity: 0; transform: translateX(230.4px); } }
+@keyframes tail { 0%, 50% { transform: none; animation-timing-function: steps(12); } 60%, 100% { transform: translateX(115.2px); } }
+@keyframes caret { 0%, 46% { opacity: 0; } 46.1%, 62% { opacity: 1; } 62.1%, 100% { opacity: 0; } }
+@keyframes error { 0%, 25% { opacity: 0; } 27%, 58% { opacity: 1; } 60%, 100% { opacity: 0; } }
+@keyframes done { 0%, 63% { opacity: 0; } 66%, 100% { opacity: 1; } }
+</style>
+<rect x=".5" y=".5" width="559" height="167" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<g fill="#d0d7de"><circle cx="22" cy="20" r="5"/><circle cx="40" cy="20" r="5"/><circle cx="58" cy="20" r="5"/></g>
+<text class="m " x="32.0" y="62" textLength="316.8"><tspan class="kw">const</tspan> { t } = <tspan class="fn">useParla</tspan>([checkout]);</text>
+<g class="line">
+<text class="m " x="32.0" y="94" textLength="211.2">t.checkout.cart.<tspan class="fn">items</tspan>(</text>
+<text class="m " x="243.2" y="94" textLength="115.2">{ count: <tspan class="nu">3</tspan> }</text>
+<g class="tail">
+<rect x="243.2" y="78" width="124.8" height="22" fill="#ffffff"/>
+<text class="m " x="243.2" y="94" textLength="19.2">);</text>
+<rect class="caret" x="243.2" y="79" width="2" height="20" fill="#1f2328"/>
+</g>
+<g class="done"><text class="m co" x="387.2" y="94" textLength="115.2">// "3 items"</text></g>
+<g class="cover">
+<rect x="32" y="78" width="230.4" height="22" fill="#ffffff"/>
+<rect x="32" y="79" width="2" height="20" fill="#1f2328"/>
+</g>
+<g class="error">
+<path d="M185.6 102l3 -3l3 3l3 -3l3 3l3 -3l3 3l3 -3l3 3l3 -3l3 3l3 -3l3 3l3 -3l3 3l3 -3l3 3" fill="none" stroke="#d1242f" stroke-width="1.5"/>
+<rect x="185.6" y="114" width="322" height="32" rx="6" fill="#ffebe9" stroke="#d1242f" stroke-opacity=".4"/>
+<text class="m er" x="198.6" y="134" textLength="296">Expected 1 arguments, but got 0. ts(2554)</text>
+</g>
+</g>
+</svg>
