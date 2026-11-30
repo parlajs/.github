@@ -1,0 +1,175 @@
+<svg width="400" height="167" viewBox="0 0 400 167" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title-id desc-id">
+  <title id="title-id">parlajs&#39; organization activity (last 30 days)</title>
+  <desc id="desc-id">PRs opened: 9, PRs merged: 8, Issues opened: 0, Issues closed: 0, Commits: 17</desc>
+  <style>
+    .header {
+      font: 600 18px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif;
+      fill: #2b5cff;
+      animation: fadeInAnimation 0.8s ease-in-out backwards;
+    }
+    /* The icon reads against the title rather than with it, so it keeps its own color. */
+    .title-icon {
+      fill: #2b5cff;
+      animation: fadeInAnimation 0.8s ease-in-out backwards;
+    }
+    .title-accent {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: trailAnimation 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.2s backwards;
+    }
+    .header {
+      font-size: 16.8px;
+    }
+    @supports(-moz-appearance: auto) {
+      /* Selector detects Firefox */
+      .header {
+        font-size: 14.4px;
+      }
+    }
+    .stat {
+      font: 400 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif;
+      fill: #121833;
+      font-variant-numeric: tabular-nums;
+    }
+    .stagger {
+      animation: fadeInAnimation 0.3s ease-in-out backwards;
+    }
+    .not_bold {
+      font-weight: 400;
+      opacity: 0.75;
+    }
+    .bold {
+      font-weight: 600;
+    }
+    .icon {
+      fill: #2b5cff;
+      opacity: 0.75;
+      display: block;
+    }
+    @keyframes growWidthAnimation {
+      from {
+        width: 0;
+      }
+      to {
+        width: 100%;
+      }
+    }
+    .lang-progress {
+      animation: growWidthAnimation 0.6s ease-in-out backwards;
+      fill: url(#heat);
+    }
+    .progress-background {
+      fill: #ddd;
+    }
+    /* Animations */
+    @keyframes scaleInAnimation {
+      from {
+        transform: translate(-5px, 5px) scale(0);
+      }
+      to {
+        transform: translate(-5px, 5px) scale(1);
+      }
+    }
+    @keyframes fadeInAnimation {
+      from {
+        opacity: 0;
+      }
+      to {
+        opacity: 1;
+      }
+    }
+    @keyframes trailAnimation {
+      from {
+        transform: scaleX(0);
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation-duration: 0s !important;
+        animation-delay: 0s !important;
+      }
+    }
+  </style>
+  <defs>
+    <linearGradient id="heat" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" class="heat-0" stop-color="#0891b2" />
+      <stop offset="0.55" class="heat-1" stop-color="#2b5cff" />
+      <stop offset="1" class="heat-2" stop-color="#6d3cf0" />
+    </linearGradient>
+    <linearGradient id="heat-trail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" class="heat-0" stop-color="#0891b2" />
+      <stop offset="0.3" class="heat-1" stop-color="#2b5cff" />
+      <stop offset="0.7" class="heat-2" stop-color="#6d3cf0" stop-opacity="0.5" />
+      <stop offset="1" class="heat-2" stop-color="#6d3cf0" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="heat-band" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" class="band-0" stop-color="#0891b2" stop-opacity="0.05" />
+      <stop offset="0.55" class="band-1" stop-color="#2b5cff" stop-opacity="0.05" />
+      <stop offset="1" class="band-2" stop-color="#6d3cf0" stop-opacity="0.035" />
+    </linearGradient>
+    <radialGradient id="heat-glow" cx="0.95" cy="1.05" r="0.8">
+      <stop offset="0" class="glow-core" stop-color="#2b5cff" stop-opacity="0.05" />
+      <stop offset="0.45" class="glow-edge" stop-color="#6d3cf0" stop-opacity="0.017" />
+      <stop offset="1" class="heat-2" stop-color="#6d3cf0" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect data-testid="card-bg" class="card-bg" x="0.5" y="0.5" rx="14" height="99%" width="399" stroke="#2b5cff4d" fill="#f7f9ff" stroke-opacity="1" />
+  <rect data-testid="card-glow" x="0.5" y="0.5" rx="14" height="99%" width="399" fill="url(#heat-glow)" />
+  <path data-testid="title-band" d="M0.5 14.5a14 14 0 0 1 14 -14h371a14 14 0 0 1 14 14v26.5h-399z" fill="url(#heat-band)" />
+  <g data-testid="card-title" transform="translate(18, 25)">
+    <g>
+      <svg class="title-icon" x="0" y="-13" viewBox="0 0 16 16" version="1.1" width="16" height="16">
+        <path d="M4.75 0a.75.75 0 0 1 .75.75V2h5V.75a.75.75 0 0 1 1.5 0V2h1.25c.966 0 1.75.784 1.75 1.75v10.5A1.75 1.75 0 0 1 13.25 16H2.75A1.75 1.75 0 0 1 1 14.25V3.75C1 2.784 1.784 2 2.75 2H4V.75A.75.75 0 0 1 4.75 0ZM2.5 7.5v6.75c0 .138.112.25.25.25h10.5a.25.25 0 0 0 .25-.25V7.5Zm10.75-4H2.75a.25.25 0 0 0-.25.25V6h11V3.75a.25.25 0 0 0-.25-.25Z" />
+      </svg>
+    </g>
+    <g transform="translate(25, 0)">
+      <text x="0" y="0" class="header" data-testid="header">parlajs&#39; organization activity (last 30 days)</text>
+    </g>
+    <rect data-testid="title-accent" class="title-accent" x="0" y="8" width="364" height="2" rx="1" fill="url(#heat-trail)" />
+  </g>
+  <g data-testid="main-card-body" transform="translate(0, 50)">
+    <g>
+      <g data-testid="prs-flow">
+        <g class="stagger" style="animation-delay: 120ms" transform="translate(18, 0)">
+          <svg data-testid="icon" class="icon" viewBox="0 0 16 16" version="1.1" width="16" height="16">
+            <path fill-rule="evenodd" d="M5.45 5.154A4.25 4.25 0 0 0 9.25 7.5h1.378a2.251 2.251 0 1 1 0 1.5H9.25A5.734 5.734 0 0 1 5 7.123v3.505a2.25 2.25 0 1 1-1.5 0V5.372a2.25 2.25 0 1 1 1.95-.218ZM4.25 13.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm8.5-4.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5ZM5 3.25a.75.75 0 1 0 0 .005V3.25Z" />
+          </svg>
+          <text class="stat not_bold" x="25" y="12.5">Pull requests:</text>
+          <text class="stat bold" x="364" text-anchor="end" y="12.5" data-testid="prs">9 opened &#183; 8 merged</text>
+        </g>
+        <svg width="364" x="18" y="23">
+          <rect data-testid="progress-background" class="progress-background" rx="4" ry="4" x="0" y="0" width="364" height="8" />
+          <svg data-testid="lang-progress" width="88.88888888888889%">
+            <rect width="100%" height="8" rx="4" ry="4" x="0" y="0" class="lang-progress" style="animation-delay: 420ms;" />
+          </svg>
+        </svg>
+      </g>
+    </g>
+    <g transform="translate(0, 45)">
+      <g data-testid="issues-flow">
+        <g class="stagger" style="animation-delay: 160ms" transform="translate(18, 0)">
+          <svg data-testid="icon" class="icon" viewBox="0 0 16 16" version="1.1" width="16" height="16">
+            <path fill-rule="evenodd" d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z" />
+          </svg>
+          <text class="stat not_bold" x="25" y="12.5">Issues:</text>
+          <text class="stat bold" x="364" text-anchor="end" y="12.5" data-testid="issues">0 opened &#183; 0 closed</text>
+        </g>
+        <svg width="364" x="18" y="23">
+          <rect data-testid="progress-background" class="progress-background" rx="4" ry="4" x="0" y="0" width="364" height="8" />
+          <svg data-testid="lang-progress" width="2%">
+            <rect width="100%" height="8" rx="4" ry="4" x="0" y="0" class="lang-progress" style="animation-delay: 460ms;" />
+          </svg>
+        </svg>
+      </g>
+    </g>
+    <g transform="translate(0, 90)">
+      <g class="stagger" style="animation-delay: 200ms" transform="translate(18, 0)">
+        <svg data-testid="icon" class="icon" viewBox="0 0 16 16" version="1.1" width="16" height="16">
+          <path fill-rule="evenodd" d="M1.643 3.143L.427 1.927A.25.25 0 000 2.104V5.75c0 .138.112.25.25.25h3.646a.25.25 0 00.177-.427L2.715 4.215a6.5 6.5 0 11-1.18 4.458.75.75 0 10-1.493.154 8.001 8.001 0 101.6-5.684zM7.75 4a.75.75 0 01.75.75v2.992l2.028.812a.75.75 0 01-.557 1.392l-2.5-1A.75.75 0 017 8.25v-3.5A.75.75 0 017.75 4z" />
+        </svg>
+        <text class="stat not_bold" x="25" y="12.5">Commits:</text>
+        <text class="stat bold" x="364" text-anchor="end" y="12.5" data-testid="commits">17</text>
+      </g>
+    </g>
+  </g>
+</svg>
