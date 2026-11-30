@@ -20,7 +20,7 @@
 </style>
 <rect x=".5" y=".5" width="559" height="167" rx="10" fill="#0d1117" stroke="#30363d"/>
 <g fill="#30363d"><circle cx="22" cy="20" r="5"/><circle cx="40" cy="20" r="5"/><circle cx="58" cy="20" r="5"/></g>
-<text class="m kw" x="32.0" y="62" textLength="48.0">const</text><text class="m" x="89.6" y="62" textLength="9.6">{</text><text class="m" x="108.8" y="62" textLength="9.6">t</text><text class="m" x="128.0" y="62" textLength="9.6">}</text><text class="m" x="147.2" y="62" textLength="9.6">=</text><text class="m fn" x="166.4" y="62" textLength="76.8">useParla</text><text class="m" x="243.2" y="62" textLength="124.8">([checkout]);</text>
+<text class="m kw" x="32.0" y="62" textLength="48.0">const</text><text class="m" x="89.6" y="62" textLength="9.6">t</text><text class="m" x="108.8" y="62" textLength="9.6">=</text><text class="m kw" x="128.0" y="62" textLength="48.0">await</text><text class="m" x="185.6" y="62" textLength="57.6">parla.</text><text class="m fn" x="243.2" y="62" textLength="38.4">load</text><text class="m" x="281.6" y="62" textLength="124.8">([checkout]);</text>
 <g class="line">
 <text class="m" x="32.0" y="94" textLength="153.6">t.checkout.cart.</text><text class="m fn" x="185.6" y="94" textLength="48.0">items</text><text class="m" x="233.6" y="94" textLength="9.6">(</text>
 <text class="m" x="243.2" y="94" textLength="9.6">{</text><text class="m" x="262.4" y="94" textLength="57.6">count:</text><text class="m nu" x="329.6" y="94" textLength="9.6">3</text><text class="m" x="348.8" y="94" textLength="9.6">}</text>

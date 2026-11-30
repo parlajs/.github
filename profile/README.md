@@ -13,7 +13,7 @@
 
 <div align="center">
   <img
-    src="./assets/type-error.svg"
+    src="./assets/typed-call.svg"
     alt="TypeScript reports the missing count param, and accepts it once passed"
     width="560"
   />
