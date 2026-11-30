@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://parlajs.github.io/parla/
+    about: How to use Parla
+  - name: Security
+    url: https://github.com/parlajs/parla/security/advisories/new
+    about: Report a vulnerability privately

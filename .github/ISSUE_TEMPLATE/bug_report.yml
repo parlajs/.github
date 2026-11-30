@@ -1,0 +1,28 @@
+name: Bug report
+description: Something does not work as the docs say
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: And what you expected instead. Paste the whole error, if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: A link to a repository, or the config, the catalog and the code that fail.
+    validations:
+      required: true
+  - type: textarea
+    id: versions
+    attributes:
+      label: Versions
+      description: Of the packages, your framework, TypeScript, Node and your bundler.
+      placeholder: |
+        @parlajs/react 0.1.0, @parlajs/compiler 0.1.0
+        React 19.3, TypeScript 7.0, Node 24, Vite 8
+    validations:
+      required: true
