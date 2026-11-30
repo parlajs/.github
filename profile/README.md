@@ -26,14 +26,6 @@
   </picture>
 </div>
 
-```tsx
-import { checkout } from './parla/namespaces/checkout.js';
-
-const { t } = useParla([checkout]);
-
-t.checkout.cart.items({ count: 3 }); // count: number, required
-```
-
 **[Documentation](https://parlajs.github.io/parla/)** ·
 [Getting started](https://parlajs.github.io/parla/getting-started) ·
 [Why Parla](https://parlajs.github.io/parla/why) ·
