@@ -20,10 +20,10 @@
     />
   </p>
   <p>
-  <a href="https://parlajs.github.io/parla-playground/react/"><img src="./assets/react.svg" alt="React" title="React" width="40" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://parlajs.github.io/parla-playground/solid/"><img src="./assets/solid.svg" alt="Solid" title="Solid" width="40" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://parlajs.github.io/parla-playground/svelte/"><img src="./assets/svelte.svg" alt="Svelte" title="Svelte" width="40" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://parlajs.github.io/parla-playground/vue/"><img src="./assets/vue.svg" alt="Vue" title="Vue" width="40" /></a>
+  <a href="https://parlajs.github.io/parla-showcase/react/"><img src="./assets/react.svg" alt="React" title="React" width="40" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://parlajs.github.io/parla-showcase/solid/"><img src="./assets/solid.svg" alt="Solid" title="Solid" width="40" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://parlajs.github.io/parla-showcase/svelte/"><img src="./assets/svelte.svg" alt="Svelte" title="Svelte" width="40" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://parlajs.github.io/parla-showcase/vue/"><img src="./assets/vue.svg" alt="Vue" title="Vue" width="40" /></a>
   </p>
 </div>
 
