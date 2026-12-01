@@ -7,7 +7,6 @@
     <a href="https://parlajs.github.io/parla/why">Why Parla</a> ·
     <a href="https://parlajs.github.io/parla/blog">Blog</a>
   </p>
-  <img src="./assets/speaks.svg" alt="Parla: it speaks many languages" width="300" />
   <p><sub><em>Parla</em> (/ˈparla/, "PAR-lah") is Italian for "speaks".</sub></p>
 </div>
 
