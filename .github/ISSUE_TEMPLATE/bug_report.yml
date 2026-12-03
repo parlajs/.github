@@ -20,9 +20,8 @@ body:
     id: versions
     attributes:
       label: Versions
-      description: Of the packages, your framework, TypeScript, Node and your bundler.
-      placeholder: |
-        @parlajs/react 0.1.0, @parlajs/compiler 0.1.0
-        React 19.3, TypeScript 7.0, Node 24, Vite 8
+      description: |
+        The output of `npx -y envinfo --npmPackages '{@parlajs/*,react,vue,svelte,solid-js,typescript,vite}' --binaries`, run where Parla is installed.
+      render: shell
     validations:
       required: true
