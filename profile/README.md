@@ -7,7 +7,6 @@
   <p>
     <a href="https://parlajs.github.io/parla/"><strong>Documentation</strong></a> ·
     <a href="https://parlajs.github.io/parla/getting-started">Getting started</a> ·
-    <a href="https://parlajs.github.io/parla/why">Why Parla</a> ·
     <a href="https://parlajs.github.io/parla/blog">Blog</a>
   </p>
   <p><sub><em>Parla</em> (/ˈparla/, "PAR-lah") is Italian for "speaks".</sub></p>
