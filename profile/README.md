@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.svg" />
-    <img src="./assets/logo.svg" alt="Parla" width="280" />
+    <img src="./assets/logo.svg" alt="Parla" width="318" />
   </picture>
   <p><strong>Type-safe i18n: one API, per-locale lazy loading, ICU and MessageFormat 2.</strong></p>
   <p>
